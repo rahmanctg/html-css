@@ -1,0 +1,38 @@
+h1{
+
+  text-align: center;
+}
+table {
+  font-size: 30px;
+}
+h1{
+ background-color:bisque ; color: blue;
+}
+thead{
+  background-color:pink;color:yellow ;
+}
+tbody{
+  background-color:lightblue;color: olive;
+}
+
+button{
+  background-color: rgb(220, 220, 211);color: black;
+}
+h1{
+  font-size: 50px;
+}
+tbody{
+  text-align: center;
+}
+p{
+  text-align: center;
+  
+}
+
+p{
+  font-size: 20px;
+}
+
+p{
+ color: navy;
+}
